@@ -1,9 +1,8 @@
 ---
-
 layout: page
 title: "Letter Tangle - Support"
 permalink: /letter-tangle/support/
-----------------------------------
+---
 
 # Letter Tangle Support
 
