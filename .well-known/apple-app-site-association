@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "H47QDN3A4G.com.berryduo.OfflineEssentials"
+        ],
+        "components": [
+          {
+            "/": "/offline-essentials/open/"
+          }
+        ]
+      }
+    ]
+  }
+}
