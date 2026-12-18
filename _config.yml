@@ -3,3 +3,5 @@ plugins:
 - jekyll-remote-theme
 title: Berry Duo LLC
 description: A software company building mobile applications
+include:
+- .well-known
